@@ -1,5 +1,7 @@
 # JIMBO Solver
 
+Math and other details can be found [here](details.md)
+
 A web solver for the Don't Starve Together x Balatro **JIMBO** mini-game.
 It recommends the best discard each round and keeps all solver work in the
 browser.
